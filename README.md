@@ -1,4 +1,5 @@
 # Stage 2: Handwritten Digit Classification with an MLP
+Stage 3-5: https://github.com/Pocket-sys32/ECS-170
 
 A neural network built in PyTorch that reads 28x28 images of handwritten digits and predicts which digit (0 to 9) each one shows. It reached **97.34% accuracy** on 10,000 test images.
 
